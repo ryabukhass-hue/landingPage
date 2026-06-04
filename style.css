@@ -1,0 +1,234 @@
+/* CHARITY: WATER BRAND COLORS */
+:root {
+  --yellow: #FFC907;
+  --navy: #003366;
+  --cream: #FFF7E1;
+  --white: #FFFFFF;
+  --black: #000000;
+}
+
+/* BASIC RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* PAGE STYLE */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--cream);
+  color: var(--navy);
+  line-height: 1.6;
+}
+
+/* HEADER */
+.header {
+  background-color: var(--navy);
+  margin: 12px 18px;
+  padding: 16px 40px;
+  border-radius: 8px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* LOGO */
+.logo {
+  width: 420px;
+  max-width: 60%;
+}
+
+/* DONATE BUTTON */
+.donate-btn {
+  background-color: var(--yellow);
+  color: var(--black);
+  padding: 14px 26px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 22px;
+
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.donate-btn:hover {
+  transform: scale(1.05);
+  background-color: var(--white);
+}
+
+/* HERO SECTION */
+.hero {
+  text-align: center;
+  padding: 5px 20px 40px;
+}
+
+.hero h1 {
+  color: var(--yellow);
+  font-size: 78px;
+  line-height: 1.05;
+  margin: 5px 0 25px;
+  font-weight: 800;
+}
+
+.hero p {
+  color: var(--navy);
+  font-size: 25px;
+  font-weight: bold;
+  max-width: 780px;
+  margin: 0 auto 18px;
+}
+
+/* HERO IMAGE */
+.hero-image {
+  width: 65%;
+  max-width: 830px;
+  border-radius: 16px;
+  margin-top: 18px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* STORY SECTION */
+.story {
+  background-color: var(--white);
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.story h2 {
+  color: var(--navy);
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.story p {
+  max-width: 760px;
+  margin: 0 auto;
+  font-size: 20px;
+  color: var(--black);
+}
+
+/* IMPACT SECTION */
+.impact {
+  display: flex;
+  gap: 24px;
+  padding: 60px 8%;
+  background-color: var(--cream);
+}
+
+.impact-card {
+  background-color: var(--white);
+  padding: 30px;
+  border-radius: 14px;
+  text-align: center;
+  flex: 1;
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.impact-card:hover {
+  transform: translateY(-8px);
+}
+
+.impact-card h3 {
+  color: var(--yellow);
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.impact-card p {
+  color: var(--black);
+  font-size: 18px;
+}
+
+/* FINAL CALL TO ACTION */
+.final-cta {
+  background-color: var(--navy);
+  color: var(--white);
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.final-cta h2 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.final-cta p {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.final-cta a {
+  background-color: var(--yellow);
+  color: var(--black);
+  padding: 15px 30px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 20px;
+
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.final-cta a:hover {
+  background-color: var(--white);
+  transform: scale(1.05);
+  display: inline-block;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 24px;
+  background-color: var(--white);
+  color: var(--black);
+  font-size: 15px;
+}
+
+/* RESPONSIVE DESIGN FOR TABLETS AND PHONES */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    gap: 18px;
+    padding: 20px;
+  }
+
+  .logo {
+    max-width: 90%;
+    width: 300px;
+  }
+
+  .donate-btn {
+    font-size: 18px;
+    padding: 12px 22px;
+  }
+
+  .hero h1 {
+    font-size: 46px;
+  }
+
+  .hero p {
+    font-size: 19px;
+  }
+
+  .hero-image {
+    width: 90%;
+  }
+
+  .impact {
+    flex-direction: column;
+  }
+
+  .story h2,
+  .final-cta h2 {
+    font-size: 32px;
+  }
+
+  .story p,
+  .final-cta p {
+    font-size: 18px;
+  }
+}
